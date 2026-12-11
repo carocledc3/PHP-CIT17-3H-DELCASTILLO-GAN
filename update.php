@@ -23,7 +23,7 @@ $year_level = filter_var(
     FILTER_VALIDATE_INT
 );
 
-$allowed_courses = ["BSIT", "BSCS", "BSIS"];
+$allowed_courses = ["BSIT", "BSCS", "BSIS", "BMMA"];
 
 if (
     !$id || $id < 1 ||

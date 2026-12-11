@@ -59,6 +59,7 @@
                         <option value="BSIT">BSIT</option>
                         <option value="BSCS">BSCS</option>
                         <option value="BSIS">BSIS</option>
+                        <option value="BMMA">BMMA</option>
                     </select>
                 </div>
 
@@ -84,6 +85,15 @@
             </form>
         </div>
     </div>
+</div>
+
+<div class="container">
+  <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+    <div class="col-md-4 d-flex align-items-center gap-4">
+      <span class="text-muted">Del Castillo CRC Ⅲ • Gan HLG</span>
+      <i class="text-muted">CIT17-3H</i>
+    </div>
+  </footer>
 </div>
 
 </body>

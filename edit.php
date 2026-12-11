@@ -96,7 +96,7 @@ if (!$student) {
                     <select name="course" class="form-select" required>
 
                         <?php
-                        $courses = ["BSIT", "BSCS", "BSIS"];
+                        $courses = ["BSIT", "BSCS", "BSIS", "BMMA"];
 
                         foreach ($courses as $course):
                         ?>
@@ -142,6 +142,15 @@ if (!$student) {
 
         </div>
     </div>
+</div>
+
+<div class="container">
+  <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+    <div class="col-md-4 d-flex align-items-center gap-4">
+      <span class="text-muted">Del Castillo CRC Ⅲ • Gan HLG</span>
+      <i class="text-muted">CIT17-3H</i>
+    </div>
+  </footer>
 </div>
 
 </body>

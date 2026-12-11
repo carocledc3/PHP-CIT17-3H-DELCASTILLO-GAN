@@ -33,7 +33,10 @@ if (!$student) {
 </head>
 
 <body class="bg-light">
-
+<nav class="nav bg-black p-2 flex gap-4 flex-row align-items-center">
+<img src="UPSC.svg" alt="Université Pontificale du Saint-Câlice" height="48px">
+    <span class="text-white h3">Student Management System</span>
+</nav>
 <div class="container mt-5">
 
     <div class="card shadow">
